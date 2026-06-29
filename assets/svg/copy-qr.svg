@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50px" height="50px" viewBox="0 0 50 50" version="1.1">
+<g id="surface1">
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:1;" d="M 0 50 L 22.726562 50 L 22.726562 27.273438 L 0 27.273438 Z M 4.546875 31.816406 L 18.179688 31.816406 L 18.179688 45.417969 L 4.546875 45.417969 Z M 4.546875 31.816406 "/>
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:1;" d="M 36.363281 45.453125 L 40.910156 45.453125 L 40.910156 50 L 36.363281 50 Z M 36.363281 45.453125 "/>
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:1;" d="M 45.453125 45.453125 L 50 45.453125 L 50 50 L 45.453125 50 Z M 45.453125 45.453125 "/>
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:1;" d="M 45.453125 31.816406 L 40.910156 31.816406 L 40.910156 27.273438 L 27.273438 27.273438 L 27.273438 50 L 31.816406 50 L 31.816406 36.363281 L 36.363281 36.363281 L 36.363281 40.910156 L 50 40.910156 L 50 27.273438 L 45.453125 27.273438 Z M 45.453125 31.816406 "/>
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:1;" d="M 0 22.726562 L 22.726562 22.726562 L 22.726562 0 L 0 0 Z M 4.546875 4.546875 L 18.179688 4.546875 L 18.179688 18.179688 L 4.546875 18.179688 Z M 4.546875 4.546875 "/>
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:1;" d="M 27.273438 0 L 27.273438 22.726562 L 50 22.726562 L 50 0 Z M 45.453125 18.179688 L 31.816406 18.179688 L 31.816406 4.546875 L 45.453125 4.546875 Z M 45.453125 18.179688 "/>
+</g>
+</svg>
